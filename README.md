@@ -1,24 +1,42 @@
 # ECO-SYS Webassembly Runtime
 
-A starter integration surface for language toolchains and build matrices.
+> A local starter for Webassembly Runtime in language and build tooling.
 
-This repository is a runnable Node.js 22 starter with a local browser UI, health endpoint, deterministic demo, tests, and CI. It uses no external services or credentials.
+## What this repository is for
 
-## Requirements
+This repository is the ECO-SYS starting point for **Webassembly Runtime**. Its focus is describing language, framework, or build-tool checks. Use it to explore the problem area, add domain rules, and validate changes locally.
 
-- Node.js 22 or newer
-- npm 10 or newer
+## What it can do today
 
-## Install and run
+The current demo validates a unique list of runtimes and models lint/build/test checks. It does not compile or execute the named language or framework.
+
+## What you will find
+
+- `src/core.js` — tested domain helpers for the language tooling demo.
+- `server.mjs` — a small Node.js HTTP server with a browser UI and JSON endpoints.
+- `public/` — the local interface and its styles.
+- `test/core.test.js` — unit and HTTP tests.
+- `docs/` — architecture and development notes.
+- `.github/workflows/ci.yml` — install, lint, build, and test checks.
+
+## What solution you get
+
+A tested contract for describing a build matrix before adding real compiler and toolchain adapters.
+
+The local app exposes `GET /api/health` for readiness and `GET /api/demo` for the deterministic example. The browser button runs that same example.
+
+## Run it
+
+Requirements: Node.js 22+ and npm 10+.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open [http://127.0.0.1:4173](http://127.0.0.1:4173) and select **Run local demo**.
+Open [http://127.0.0.1:4173](http://127.0.0.1:4173).
 
-## Quality checks
+Run the checks before changing or sharing the starter:
 
 ```sh
 npm run lint
@@ -26,10 +44,10 @@ npm run build
 npm test
 ```
 
-The HTTP health check is available at `/api/health`; the deterministic sample is available at `/api/demo`.
+## Next steps
 
-## Scope and safety
+Connect the target toolchain, pin supported versions, and run its actual compiler, linter, and tests in CI.
 
-This is a starter, not a production implementation. The demo is local and deterministic. Security examples inspect sample configuration only. Compute examples simulate scheduling. System and firmware examples validate manifests read-only and do not write to hardware.
+## Scope
 
-See [architecture notes](docs/ARCHITECTURE.md) and [development guide](docs/DEVELOPMENT.md).
+This is a functional starter, not a production-ready platform. It uses no external services, credentials, database, or hardware. Add integrations only with explicit configuration, tests, and operational documentation.
