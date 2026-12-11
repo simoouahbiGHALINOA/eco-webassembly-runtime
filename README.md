@@ -1,53 +1,58 @@
-# ECO-SYS Webassembly Runtime
+<div align="center">
 
-> A local starter for Webassembly Runtime in language and build tooling.
+# eco-webassembly-runtime
 
-## What this repository is for
+**ECO-SYS | Webassembly Runtime Project**
 
-This repository is the ECO-SYS starting point for **Webassembly Runtime**. Its focus is describing language, framework, or build-tool checks. Use it to explore the problem area, add domain rules, and validate changes locally.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-webassembly-runtime/blob/main/LICENSE)
+[![Technology: Node.js](https://img.shields.io/badge/Technology-Node.js-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-webassembly-runtime)
 
-## What it can do today
+</div>
 
-The current demo validates a unique list of runtimes and models lint/build/test checks. It does not compile or execute the named language or framework.
+---
 
-## What you will find
+## Overview
 
-- `src/core.js` — tested domain helpers for the language tooling demo.
-- `server.mjs` — a small Node.js HTTP server with a browser UI and JSON endpoints.
-- `public/` — the local interface and its styles.
-- `test/core.test.js` — unit and HTTP tests.
-- `docs/` — architecture and development notes.
-- `.github/workflows/ci.yml` — install, lint, build, and test checks.
+**eco-webassembly-runtime** is the ECO-SYS project for independent software components and developer workflows. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
 
-## What solution you get
+## Project layout
 
-A tested contract for describing a build matrix before adding real compiler and toolchain adapters.
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
 
-The local app exposes `GET /api/health` for readiness and `GET /api/demo` for the deterministic example. The browser button runs that same example.
+## Development
 
-## Run it
+The primary implementation technology is **Node.js**.
 
-Requirements: Node.js 22+ and npm 10+.
-
-```sh
+```powershell
 npm ci
 npm run dev
-```
-
-Open [http://127.0.0.1:4173](http://127.0.0.1:4173).
-
-Run the checks before changing or sharing the starter:
-
-```sh
-npm run lint
 npm run build
 npm test
 ```
 
-## Next steps
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-Connect the target toolchain, pin supported versions, and run its actual compiler, linter, and tests in CI.
+## ECO-SYS integration
 
-## Scope
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
 
-This is a functional starter, not a production-ready platform. It uses no external services, credentials, database, or hardware. Add integrations only with explicit configuration, tests, and operational documentation.
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-webassembly-runtime/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-webassembly-runtime) | [README](https://github.com/simoouahbiGHALINOA/eco-webassembly-runtime#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-webassembly-runtime/blob/main/LICENSE)
+
+</div>
